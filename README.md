@@ -12,7 +12,7 @@
 
 CS student at CUNY Queens College building at the intersection of software and design. Coming from an artistic background, I think carefully about how interfaces feel, not just how they work.
 
-Currently Secretary at **Code For All**, a Discord community of 2,000+ members.
+Preisdent at **Code For All**, a tech Discord community of 2,000+ members.
 
 ---
 
