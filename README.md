@@ -1,51 +1,17 @@
-<div align="center">
-
-# Andrew Jiang
-*Engineering with an Artistic Eye*
-
-![Queens College '27](https://img.shields.io/badge/Queens_College_'27-1B3A8C?style=flat-square&logoColor=white)
-![New York, NY](https://img.shields.io/badge/New_York,_NY-1B3A8C?style=flat-square&logoColor=white)
-
-</div>
-
----
-
-CS student at CUNY Queens College building at the intersection of software and design. Coming from an artistic background, I think carefully about how interfaces feel, not just how they work.
-
-Preisdent at **Code For All**, a tech Discord community of 2,000+ members.
-
----
-
-## Experience
-
-**[Pear Protocol](https://www.pear.garden/)** `Jan 2024 – Jan 2025` — Python automation pipeline processing a 10,000+ image generative collection with 100% metadata compliance. `Python`
-
----
-
-## Projects
-
-**[HackKnight 2026](https://hackknight.org/)** — Event platform for 200+ participants with a custom schedule engine and CI/CD pipelines across a 3-person team. `Next.js` `TypeScript` `PostgreSQL` `Express`
-
-**[Art Fundamentals Tutor](https://taseenc718.github.io/Art_Fundamentals_Tutor/)** — Gemini Pro Vision + Three.js perspective workspace; 90% rubric correlation, 60% image payload reduction. `React` `TypeScript` `Three.js`
-
-**[Bank Statement Parser](https://github.com/ajiangny/bank_parser)** — Regex engine processing 10,000+ transactions at 97% accuracy; cut client reconciliation time by 85%. `Python` `SQLite`
-
-**[Kanto Pokedex Fire Red Inspired](https://ajiangny.github.io/kanto-pokedex/).** — Pokedex of the first 151 Pokemon. `Javascript` `CSS` `HTML`
-
----
-
-## Stack
-
-JavaScript · TypeScript · Python · React · Next.js · Tailwind CSS · Node.js · Express · PostgreSQL · Three.js · Figma
-
----
-
-## Connect
-
-<div align="center">
-
-[![Portfolio](https://img.shields.io/badge/Portfolio-1B3A8C?style=flat-square&logoColor=white)](https://ajiangart.com/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-1B3A8C?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ajiangnyc/)
-[![GitHub](https://img.shields.io/badge/GitHub-1B3A8C?style=flat-square&logo=github&logoColor=white)](https://github.com/ajiangny)
-
-</div>
+<!-- The pictures come from make/: sheet.mjs draws the sheet, bonsai.mjs the tree (every day, by the bonsai workflow). -->
+<p>
+<picture><source media="(max-width: 1011px)" srcset="sheet/top-small.png"><img src="sheet/top.png" width="100%" align="top" alt="Andrew Jiang. Hi there! I'm a computer science student at Queens College in New York, looking for software engineering internships. I'm President of Code For All, a coding community of over 2,000 on campus, and I lead development of the platform behind HackKnight, our hackathon for 200+ people."></picture>
+<picture><source media="(max-width: 1011px)" srcset="sheet/work-small.png"><img src="sheet/work.png" width="100%" align="top" alt="Selected Work. Websites, games and tools I've designed and built, alone and with teams."></picture>
+<a href="https://anjujiang.itch.io/burrow-blade"><picture><source media="(max-width: 1011px)" srcset="sheet/burrow-blade-small.png"><img src="sheet/burrow-blade.png" width="100%" align="top" alt="Burrow &amp; Blade. Game, 2026. Lead developer, team of four."></picture></a>
+<a href="https://hackknight.org/"><picture><source media="(max-width: 1011px)" srcset="sheet/hackknight-2026-small.png"><img src="sheet/hackknight-2026.png" width="100%" align="top" alt="HackKnight 2026. Website, 2026. Lead developer."></picture></a>
+<a href="https://ctpsplitbill-web.orangemoss-ffd1e12f.northcentralus.azurecontainerapps.io/"><picture><source media="(max-width: 1011px)" srcset="sheet/splitbill-small.png"><img src="sheet/splitbill.png" width="100%" align="top" alt="SplitBill. Web app, 2026. Web development fellow at CUNY Tech Prep, team of five."></picture></a>
+<a href="https://www.pear.garden/"><picture><source media="(max-width: 1011px)" srcset="sheet/pear-protocol-small.png"><img src="sheet/pear-protocol.png" width="100%" align="top" alt="Pear Protocol. Software tool, 2024. Software developer."></picture></a>
+<a href="https://github.com/ajiangny/RAG-Palette-Explorer"><picture><source media="(max-width: 1011px)" srcset="sheet/color-palette-explorer-small.png"><img src="sheet/color-palette-explorer.png" width="100%" align="top" alt="Color Palette Explorer. Web app, 2026. Developer."></picture></a>
+<a href="https://anjujiang.itch.io/ronins-revenge"><picture><source media="(max-width: 1011px)" srcset="sheet/ronins-revenge-small.png"><img src="sheet/ronins-revenge.png" width="100%" align="top" alt="Ronin's Revenge. Game, 2026. Solo developer."></picture></a>
+<a href="https://www.ajiangart.com/docs/cfa-brand-guidelines.pdf"><picture><source media="(max-width: 1011px)" srcset="sheet/code-for-all-brand-small.png"><img src="sheet/code-for-all-brand.png" width="100%" align="top" alt="Code For All Brand. Brand identity, 2025. Designer."></picture></a>
+<a href="https://lucki-draw.vercel.app/"><picture><source media="(max-width: 1011px)" srcset="sheet/blind-box-trading-app-small.png"><img src="sheet/blind-box-trading-app.png" width="100%" align="top" alt="Blind Box Trading App. Web app, 2023. Developer."></picture></a>
+<a href="https://ajiangny.github.io/kanto-pokedex/"><picture><source media="(max-width: 1011px)" srcset="sheet/kanto-pokedex-small.png"><img src="sheet/kanto-pokedex.png" width="100%" align="top" alt="Kanto Pokédex. Website, 2023. Developer."></picture></a>
+<picture><source media="(max-width: 1011px)" srcset="sheet/end-small.png"><img src="sheet/end.png" width="100%" align="top" alt=""></picture>
+<a href="https://github.com/ajiangny?tab=overview"><picture><source media="(prefers-reduced-motion: reduce) and (max-width: 1011px)" srcset="https://raw.githubusercontent.com/ajiangny/ajiangny/bonsai/bonsai-small-still.png"><source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/ajiangny/ajiangny/bonsai/bonsai-still.png"><source media="(max-width: 1011px)" srcset="https://raw.githubusercontent.com/ajiangny/ajiangny/bonsai/bonsai-small.png"><img src="https://raw.githubusercontent.com/ajiangny/ajiangny/bonsai/bonsai.png" width="100%" align="top" alt="My GitHub contributions this year, grown as a bonsai tree month by month, with my dogs Chanel and Coco beside it."></picture></a>
+<a href="https://www.ajiangart.com"><picture><source media="(max-width: 1011px)" srcset="sheet/portfolio-small.png"><img src="sheet/portfolio.png" width="25%" align="top" alt="Portfolio"></picture></a><a href="https://www.ajiangart.com/docs/resume.pdf"><picture><source media="(max-width: 1011px)" srcset="sheet/resume-small.png"><img src="sheet/resume.png" width="25%" align="top" alt="Resume"></picture></a><a href="https://www.linkedin.com/in/ajiangnyc/"><picture><source media="(max-width: 1011px)" srcset="sheet/linkedin-small.png"><img src="sheet/linkedin.png" width="25%" align="top" alt="LinkedIn"></picture></a><a href="https://instagram.com/ajiang.art/"><picture><source media="(max-width: 1011px)" srcset="sheet/instagram-small.png"><img src="sheet/instagram.png" width="25%" align="top" alt="Instagram"></picture></a>
+</p>

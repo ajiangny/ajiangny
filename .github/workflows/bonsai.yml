@@ -1,0 +1,35 @@
+# Redraws the bonsai from the day's contributions. The pictures go to a branch of their
+# own, replaced each time, so they never fill up this one's history.
+name: bonsai
+
+on:
+  schedule:
+    - cron: '17 9 * * *' # about 5 in the morning in New York
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['make/**', '.github/workflows/bonsai.yml']
+
+permissions:
+  contents: write
+
+concurrency: bonsai
+
+jobs:
+  draw:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v7
+      - run: node make/bonsai.mjs
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+      - name: Publish to the bonsai branch
+        working-directory: dist
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: |
+          git init -q -b bonsai
+          git add .
+          git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -qm 'Draw the bonsai'
+          git push -qf "https://x-access-token:${GITHUB_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" bonsai

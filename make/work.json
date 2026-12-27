@@ -1,0 +1,74 @@
+[
+  {
+    "title": "Burrow & Blade",
+    "kind": "Game",
+    "year": "2026",
+    "role": "Lead developer, team of four",
+    "picture": "burrow-fight.webp",
+    "href": "https://anjujiang.itch.io/burrow-blade"
+  },
+  {
+    "title": "HackKnight 2026",
+    "kind": "Website",
+    "year": "2026",
+    "role": "Lead developer",
+    "picture": "hackknight.webp",
+    "href": "https://hackknight.org/"
+  },
+  {
+    "title": "SplitBill",
+    "kind": "Web app",
+    "year": "2026",
+    "role": "Web development fellow at CUNY Tech Prep, team of five",
+    "picture": "splitbill.webp",
+    "href": "https://ctpsplitbill-web.orangemoss-ffd1e12f.northcentralus.azurecontainerapps.io/"
+  },
+  {
+    "title": "Pear Protocol",
+    "kind": "Software tool",
+    "year": "2024",
+    "role": "Software developer",
+    "picture": "pear.webp",
+    "href": "https://www.pear.garden/"
+  },
+  {
+    "title": "Color Palette Explorer",
+    "kind": "Web app",
+    "year": "2026",
+    "role": "Developer",
+    "picture": "palette.webp",
+    "href": "https://github.com/ajiangny/RAG-Palette-Explorer"
+  },
+  {
+    "title": "Ronin's Revenge",
+    "kind": "Game",
+    "year": "2026",
+    "role": "Solo developer",
+    "picture": "ronins.webp",
+    "href": "https://anjujiang.itch.io/ronins-revenge"
+  },
+  {
+    "title": "Code For All Brand",
+    "kind": "Brand identity",
+    "year": "2025",
+    "role": "Designer",
+    "picture": "CFA.webp",
+    "href": "https://www.ajiangart.com/docs/cfa-brand-guidelines.pdf"
+  },
+  {
+    "title": "Blind Box Trading App",
+    "kind": "Web app",
+    "year": "2023",
+    "role": "Developer",
+    "picture": "luckidraw.webp",
+    "href": "https://lucki-draw.vercel.app/"
+  },
+  {
+    "title": "Kanto Pokédex",
+    "kind": "Website",
+    "year": "2023",
+    "role": "Developer",
+    "picture": "pokedex.webp",
+    "href": "https://ajiangny.github.io/kanto-pokedex/"
+  }
+]
